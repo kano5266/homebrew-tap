@@ -1,8 +1,8 @@
 # Homebrew tap for Proof and proof-term
 
 ```sh
-brew install --cask kano5266/proof/proof   # Proof, the Mac app
-brew install kano5266/proof/proof-term     # proof-term, for the terminal
+brew install --cask kano5266/tap/proof     # Proof, the Mac app
+brew install kano5266/tap/proof-term       # proof-term, for the terminal
 ```
 
 [Proof](https://github.com/kano5266/proof) is a PDF reader for LaTeX on the Mac. [proof-term](https://github.com/kano5266/proof-term) is its sister app for the terminal, on macOS and Linux.
