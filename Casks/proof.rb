@@ -1,14 +1,14 @@
 cask "proof" do
-  version "0.1"
-  sha256 "48a29c65a67b1fe7afb4214dc07fa1b9c97829aef650a09ed52e92abb623bbc0"
+  version "0.2"
+  sha256 "02f942e7351edf4cd3c21bc364910a386659bc6a23f5ff79c1b7c3860fef3dd1"
 
-  url "https://github.com/kano5266/proof/releases/download/v#{version}/Proof.zip"
+  url "https://github.com/kano5266/proof/releases/download/v#{version}/Proof.dmg"
   name "Proof"
   desc "PDF reader for LaTeX, with SyncTeX both ways"
   homepage "https://github.com/kano5266/proof"
 
   depends_on arch: :arm64
-  depends_on macos: ">= :tahoe"
+  depends_on macos: :sequoia
 
   app "Proof.app"
 

@@ -1,6 +1,6 @@
 cask "capsule-papers" do
-  version "0.1"
-  sha256 "04aa899edd1af083471da5599bd74141568b497ce4b569c8515749ab673c61f5"
+  version "0.2"
+  sha256 "57fcc43e26ecd888b33d35534fe16ec45754938158c568680fe61dcd536de30a"
 
   url "https://github.com/kano5266/capsule-papers/releases/download/v#{version}/Capsule-Papers.dmg"
   name "Capsule Papers"
@@ -8,7 +8,7 @@ cask "capsule-papers" do
   homepage "https://github.com/kano5266/capsule-papers"
 
   depends_on arch: :arm64
-  depends_on macos: :golden_gate
+  depends_on macos: :sequoia
 
   app "Capsule Papers.app"
   binary "#{appdir}/Capsule Papers.app/Contents/MacOS/papers-cli", target: "papers"
