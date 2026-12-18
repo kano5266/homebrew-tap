@@ -1,6 +1,6 @@
 cask "proof" do
-  version "0.2"
-  sha256 "02f942e7351edf4cd3c21bc364910a386659bc6a23f5ff79c1b7c3860fef3dd1"
+  version "0.2.1"
+  sha256 "6cc9ed40983c859054785bdd93108ab1b06bb1cf4bef664b09463532ee47fe85"
 
   url "https://github.com/kano5266/proof/releases/download/v#{version}/Proof.dmg"
   name "Proof"

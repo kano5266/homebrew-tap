@@ -1,6 +1,6 @@
 cask "capsule-papers" do
-  version "0.2"
-  sha256 "57fcc43e26ecd888b33d35534fe16ec45754938158c568680fe61dcd536de30a"
+  version "0.2.1"
+  sha256 "54dfdd5b1fd3fca94425d8312abf80d91c17a928289abf0a6a710ab32da26b81"
 
   url "https://github.com/kano5266/capsule-papers/releases/download/v#{version}/Capsule-Papers.dmg"
   name "Capsule Papers"
