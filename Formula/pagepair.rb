@@ -3,8 +3,8 @@
 class Pagepair < Formula
   desc "Translate a paper's PDF with its layout kept"
   homepage "https://github.com/kano5266/pagepair"
-  url "https://github.com/kano5266/pagepair/releases/download/v0.8.0/pagepair-0.8.0.txt"
-  sha256 "dfe5aec1142b556491626f736a54b472f82b8dac30f243a87ecb0411096322fc"
+  url "https://github.com/kano5266/pagepair/releases/download/v0.8.1/pagepair-0.8.1.txt"
+  sha256 "bbf1fbe93cd01832b1fc3485cf4851f8ff372fb59f07e742b628af03cb69e433"
   license "AGPL-3.0-only"
 
   depends_on arch: :arm64
